@@ -1,5 +1,6 @@
 // brute force approach
-
+// t.c : O(n+m)
+// s.c : O(m)
 
 /* Binary Tree Node Structure
 class Node {
