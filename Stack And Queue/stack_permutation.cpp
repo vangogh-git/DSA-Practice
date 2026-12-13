@@ -27,3 +27,28 @@ class Solution {
         else return false;
     }
 };
+
+
+// tc : O(n)
+// sc : O(n)
+// same approach different code
+
+class Solution {
+  public:
+    bool validateOp(vector<int>& a, vector<int>& b) {
+        
+        stack<int> st;
+        int j=0;
+        
+        for(int i=0 ; i<a.size() ; i++) {
+            st.push(a[i]);
+            while(st.size() != 0 && st.top() == b[j]) {
+                st.pop();
+                j++;
+            }
+        }
+        
+        if(j==b.size() && st.size()==0) return true;
+        else return false;
+    }
+};
