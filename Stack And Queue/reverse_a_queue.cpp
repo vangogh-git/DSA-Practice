@@ -1,5 +1,22 @@
 // tc = O(n)
 // sc = O(n)
+// expected approach
+
+class Solution {
+  public:
+    void reverseQueue(queue<int> &q) {
+        if(q.empty()) return ;
+        
+        int ele = q.front();
+        q.pop();
+        
+        reverseQueue(q);
+        q.push(ele);
+    }
+};
+
+// tc = O(n)
+// sc = O(n)
 
 class Solution {
     stack<int> st;
