@@ -12,10 +12,6 @@ class Solution {
         st.push(arr[n-1]);
         
         for(int i=n-2 ; i>=0 ; i--) {
-            if(st.top() > arr[i]) {
-                ans[i] = st.top();
-            }
-            else {
                 while(st.top() <= arr[i]) {
                     st.pop();
                     if(st.empty())  {
@@ -26,7 +22,6 @@ class Solution {
                 if(!st.empty()) {
                     ans[i] = st.top();
                 }
-            }
             st.push(arr[i]);
         }
         return ans;
